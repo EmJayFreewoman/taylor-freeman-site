@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>This site has moved — Marjorie Freeman</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://emjayfreewoman.github.io/Marjorie-Freeman-Digital-Portfolio/">
+  <script>
+    // Send visitors to the same page on the new address.
+    // Example: /taylor-freeman-site/blog.html -> /Marjorie-Freeman-Digital-Portfolio/blog.html
+    var OLD = "/taylor-freeman-site";
+    var NEW = "https://emjayfreewoman.github.io/Marjorie-Freeman-Digital-Portfolio";
+    var path = location.pathname;
+    var rest = path.indexOf(OLD) === 0 ? path.slice(OLD.length) : "/";
+    if (rest === "/index.html") rest = "/";
+    location.replace(NEW + (rest || "/") + location.search + location.hash);
+  </script>
+  <!-- Fallback if JavaScript is off: go to the new homepage -->
+  <meta http-equiv="refresh" content="0; url=https://emjayfreewoman.github.io/Marjorie-Freeman-Digital-Portfolio/">
+</head>
+<body>
+  <p>This site has moved to
+    <a href="https://emjayfreewoman.github.io/Marjorie-Freeman-Digital-Portfolio/">emjayfreewoman.github.io/Marjorie-Freeman-Digital-Portfolio</a>.
+  </p>
+</body>
+</html>
